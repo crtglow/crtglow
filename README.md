@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg">
+  <img src="assets/banner.jpg" width="420">
 </p>
 
 <h3 align="center">
