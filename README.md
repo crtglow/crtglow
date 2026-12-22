@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://lfm.tkkr.dev/nowplaying?username=loscamp&size=100&transparent=true">
+  <img src="https://lastfm-recently-played.vercel.app/api?user=loscamp&width=400">
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=crtglow&color=grey&label=ㆍ">
